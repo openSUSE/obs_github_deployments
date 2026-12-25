@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "activesupport"
-  spec.add_dependency "dry-cli", ">= 0.6", "< 2.0"
+  spec.add_dependency "dry-cli", ">= 0.6", "< 3.0"
   spec.add_dependency "octokit", ">= 4.22", "< 11.0"
   spec.add_dependency "zeitwerk", "~> 2.4"
 
